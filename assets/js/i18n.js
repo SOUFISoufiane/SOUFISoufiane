@@ -2,8 +2,8 @@
 const translations = {
   // === Navigation ===
   nav: {
-    fr: { home: "Accueil", skills: "Comp\u00e9tences", projects: "Projets", gallery: "Galerie", contact: "Contact", blog: "Blog", admin: "Admin" },
-    en: { home: "Home", skills: "Skills", projects: "Projects", gallery: "Gallery", contact: "Contact", blog: "Blog", admin: "Admin" }
+    fr: { home: "Accueil", skills: "Comp\u00e9tences", projects: "Projets", gallery: "Galerie", contact: "Contact", blog: "Blog" },
+    en: { home: "Home", skills: "Skills", projects: "Projects", gallery: "Gallery", contact: "Contact", blog: "Blog" }
   },
 
   // === Footer ===
@@ -21,8 +21,7 @@ const translations = {
       gallery: "Galerie | Soufi Soufiane",
       contact: "Contact | Soufi Soufiane",
       minesweeper: "D\u00e9mineur | Soufi Soufiane",
-      blog: "Blog | Soufi Soufiane",
-      admin: "Admin | Soufi Soufiane"
+      blog: "Blog | Soufi Soufiane"
     },
     en: {
       home: "Soufi Soufiane | Portfolio",
@@ -31,8 +30,7 @@ const translations = {
       gallery: "Gallery | Soufi Soufiane",
       contact: "Contact | Soufi Soufiane",
       minesweeper: "Minesweeper | Soufi Soufiane",
-      blog: "Blog | Soufi Soufiane",
-      admin: "Admin | Soufi Soufiane"
+      blog: "Blog | Soufi Soufiane"
     }
   },
 
@@ -342,65 +340,6 @@ const translations = {
       pageTitle: "Blog",
       noPosts: "No posts yet. Check back soon!"
     }
-  },
-
-  // =====================
-  // ADMIN PAGE
-  // =====================
-  admin: {
-    fr: {
-      pageTitle: "Administration",
-      loginTitle: "Connexion administrateur",
-      passwordPlaceholder: "Mot de passe",
-      loginBtn: "Se connecter",
-      dashboardTitle: "Tableau de bord",
-      logout: "D\u00e9connexion",
-      tabBlog: "Blog",
-      tabAnalytics: "Analytiques",
-      tabContact: "Messages",
-      tabContent: "Contenu",
-      blogTitleLabel: "Titre de l'article",
-      blogDateLabel: "Date",
-      blogTagsLabel: "Tags (s\u00e9par\u00e9s par des virgules)",
-      blogContentLabel: "Contenu (Markdown)",
-      saveDraft: "Sauvegarder brouillon",
-      publish: "Publier (t\u00e9l\u00e9charger HTML)",
-      draftsTitle: "Brouillons",
-      analyticsTitle: "Statistiques du site",
-      analyticsOpen: "Ouvrir le tableau de bord GoatCounter \u2192",
-      contactTitle: "Messages re\u00e7us",
-      contactDesc: "Les messages envoy\u00e9s via le formulaire de contact sont g\u00e9r\u00e9s par Formspree.",
-      contactLink: "Acc\u00e9der au tableau de bord Formspree",
-      contactTip: "Connectez-vous avec le compte associ\u00e9 au formulaire pour voir et g\u00e9rer vos messages.",
-      editLangLabel: "Langue \u00e0 \u00e9diter :",
-      exportBtn: "Exporter i18n.js"
-    },
-    en: {
-      pageTitle: "Administration",
-      loginTitle: "Admin Login",
-      passwordPlaceholder: "Password",
-      loginBtn: "Log in",
-      dashboardTitle: "Dashboard",
-      logout: "Log out",
-      tabBlog: "Blog",
-      tabAnalytics: "Analytics",
-      tabContact: "Messages",
-      tabContent: "Content",
-      blogTitleLabel: "Post title",
-      blogDateLabel: "Date",
-      blogTagsLabel: "Tags (comma-separated)",
-      blogContentLabel: "Content (Markdown)",
-      saveDraft: "Save draft",
-      publish: "Publish (download HTML)",
-      draftsTitle: "Drafts",
-      analyticsTitle: "Site Statistics",
-      analyticsOpen: "Open GoatCounter dashboard \u2192",
-      contactTitle: "Received Messages",
-      contactDesc: "Messages sent through the contact form are managed by Formspree.",
-      contactLink: "Access Formspree dashboard",
-      contactTip: "Log in with the account linked to your form to view and manage messages.",
-      editLangLabel: "Language to edit:",
-      exportBtn: "Export i18n.js"
-    }
   }
+
 };

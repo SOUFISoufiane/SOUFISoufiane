@@ -37,7 +37,7 @@ Après plusieurs années dans un autre secteur, j’ai décidé de m’orienter 
 
 | BUT 1 | BUT 2 | BUT 3 | INGÉ 1 | INGÉ 2 | INGÉ 3 |
 |:-----:|:-----:|:-----:|:------:|:------:|:------:|
-| ✅    | ⏳     | ⏳     | ⏳      | ⏳      | ⏳      |
+| ✅    | ✅     | ⏳     | ⏳      | ⏳      | ⏳      |
 
 ## 📊 Progression
 
