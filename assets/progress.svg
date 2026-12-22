@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="96" viewBox="0 0 720 96" role="img" aria-label="Parcours : BUT 1 et BUT 2 terminés, BUT 3 en cours, cycle ingénieur à venir">
+  <style>
+    .done   { fill: #0a192f; }
+    .cur-bg { fill: #dbe4f0; }
+    .cur    { fill: #0a192f; }
+    .todo   { fill: none; stroke: #b8c2d0; stroke-width: 1.5; stroke-dasharray: 4 4; }
+    .lbl    { font: 600 13px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #0a192f; text-anchor: middle; }
+    .lbl.f  { fill: #8a94a3; font-weight: 500; }
+    .sep    { stroke: #b8c2d0; stroke-width: 1.5; }
+    .dot    { fill: #2f81f7; }
+    .pulse  { fill: #2f81f7; opacity: .35; transform-box: fill-box; transform-origin: center; animation: p 2s ease-out infinite; }
+    @keyframes p { 0% { transform: scale(1); opacity: .45; } 100% { transform: scale(2.6); opacity: 0; } }
+    @media (prefers-color-scheme: dark) {
+      .done, .cur { fill: #58a6ff; }
+      .cur-bg { fill: #1f2a3a; }
+      .todo, .sep { stroke: #3d4756; }
+      .lbl { fill: #e6edf3; }
+      .lbl.f { fill: #7d8590; }
+    }
+  </style>
+
+  <!-- BUT GEII -->
+  <rect class="done"   x="10"  y="28" width="108" height="14" rx="7"/>
+  <rect class="done"   x="126" y="28" width="108" height="14" rx="7"/>
+  <rect class="cur-bg" x="242" y="28" width="108" height="14" rx="7"/>
+  <rect class="cur"    x="242" y="28" width="40"  height="14" rx="7"/>
+  <circle class="pulse" cx="282" cy="35" r="7"/>
+  <circle class="dot"   cx="282" cy="35" r="7"/>
+
+  <line class="sep" x1="364" y1="18" x2="364" y2="52"/>
+
+  <!-- Cycle ingénieur -->
+  <rect class="todo" x="378" y="28.75" width="106.5" height="12.5" rx="6.25"/>
+  <rect class="todo" x="494" y="28.75" width="106.5" height="12.5" rx="6.25"/>
+  <rect class="todo" x="610" y="28.75" width="100"   height="12.5" rx="6.25"/>
+
+  <text class="lbl"   x="64"  y="70">BUT 1</text>
+  <text class="lbl"   x="180" y="70">BUT 2</text>
+  <text class="lbl"   x="296" y="70">BUT 3</text>
+  <text class="lbl f" x="431" y="70">INGÉ 1</text>
+  <text class="lbl f" x="547" y="70">INGÉ 2</text>
+  <text class="lbl f" x="660" y="70">INGÉ 3</text>
+</svg>

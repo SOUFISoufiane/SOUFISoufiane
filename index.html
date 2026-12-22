@@ -59,6 +59,7 @@
     .objectives .done { border-left-color: #2ecc71; }
     .objectives .in-progress { border-left-color: #3498db; }
     .obj-text { flex: 1; margin-right: 1rem; }
+    .obj-detail { display: block; margin-top: 0.25rem; font-size: 0.85rem; color: var(--text-muted); }
     .obj-status {
       padding: 0.25rem 0.75rem; border-radius: 999px; font-size: 0.75rem;
       font-weight: 600; white-space: nowrap; flex-shrink: 0;
@@ -167,7 +168,7 @@
       <h2 data-i18n="home.objectivesTitle">Objectifs professionnels</h2>
       <ul class="objectives">
         <li class="done">
-          <span class="obj-text" data-i18n="home.obj1">Obtenir une alternance de 24 mois en automatisation industrielle</span>
+          <span class="obj-text"><span data-i18n="home.obj1">Obtenir une alternance de 24 mois en automatisation industrielle</span><small class="obj-detail" data-i18n="home.obj1Detail">Michelin Blanzy &middot; apprenti au Bureau d&rsquo;&Eacute;tudes automatisme et &eacute;lectricit&eacute;, depuis septembre 2025</small></span>
           <span class="obj-status" data-i18n="home.status_achieved">Obtenue</span>
         </li>
         <li class="in-progress">
@@ -195,7 +196,7 @@
         <div class="progress-step future">INGE 2</div>
         <div class="progress-step future">INGE 3</div>
       </div>
-      <p class="progress-label" data-i18n="home.progressLabel">Actuellement en fin de 2e ann&eacute;e &mdash; 50% du parcours accompli</p>
+      <p class="progress-label" data-i18n="home.progressLabel">Actuellement en 3e ann&eacute;e de BUT GEII</p>
     </section>
 
     <section class="home-section">

@@ -49,6 +49,7 @@ const translations = {
 
       objectivesTitle: "Objectifs professionnels",
       obj1: "Obtenir une alternance de 24 mois en automatisation industrielle",
+      obj1Detail: "Michelin Blanzy \u00b7 apprenti au Bureau d\u2019\u00c9tudes automatisme et \u00e9lectricit\u00e9, depuis septembre 2025",
       obj2: "Travailler sur des projets d\u2019automates, de supervision ou de d\u00e9veloppement embarqu\u00e9",
       obj3: "D\u00e9velopper des comp\u00e9tences solides en programmation industrielle, robotique et conception de syst\u00e8mes",
       obj4: "\u00c9voluer vers un poste d\u2019ing\u00e9nieur en automatisation & robotique d\u2019ici 5 ans",
@@ -57,7 +58,7 @@ const translations = {
       status_planned: "Pr\u00e9vu",
 
       progressTitle: "Parcours de formation",
-      progressLabel: "Actuellement en fin de 2e ann\u00e9e \u2014 50% du parcours accompli",
+      progressLabel: "Actuellement en 3e ann\u00e9e de BUT GEII",
 
       skillsTitle: "Comp\u00e9tences cl\u00e9s",
       skillAutoTitle: "Automatisme",
@@ -101,6 +102,7 @@ const translations = {
 
       objectivesTitle: "Professional objectives",
       obj1: "Secure a 24-month apprenticeship in industrial automation",
+      obj1Detail: "Michelin Blanzy \u00b7 apprentice in the Automation & Electrical Design Office, since September 2025",
       obj2: "Work on PLC, supervision, or embedded development projects",
       obj3: "Build strong skills in industrial programming, robotics, and systems design",
       obj4: "Grow into an automation & robotics engineer role within 5 years",
@@ -109,7 +111,7 @@ const translations = {
       status_planned: "Planned",
 
       progressTitle: "Education path",
-      progressLabel: "Currently finishing 2nd year \u2014 50% of the path completed",
+      progressLabel: "Currently in 3rd year of the BUT GEII",
 
       skillsTitle: "Key skills",
       skillAutoTitle: "Automation",

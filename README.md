@@ -23,7 +23,7 @@ Après plusieurs années dans un autre secteur, j’ai décidé de m’orienter 
 
 ## 🎯 Objectifs professionnels
 
-- 💼 Obtenir une alternance de 24 mois dans le domaine de l’automatisation industrielle (Obtenue)
+- 💼 Obtenir une alternance de 24 mois dans le domaine de l’automatisation industrielle (Obtenue) · Michelin Blanzy, apprenti au Bureau d’Études automatisme et électricité depuis septembre 2025
 - 🔧 Travailler sur des projets d’automates, de supervision ou de développement embarqué
 - 🧠 Développer des compétences solides en programmation industrielle, robotique et conception de systèmes
 - 🚀 Évoluer vers un poste d’ingénieur en automatisation & robotique d’ici 5 ans
@@ -41,12 +41,10 @@ Après plusieurs années dans un autre secteur, j’ai décidé de m’orienter 
 
 ## 📊 Progression
 
-<div style="width: 35%; max-width: 890px; height: auto; overflow: hidden; display: flex; align-items: center; justify-content: center;">
-  <img src="./assets/gallery/Progression_50_percent.png" style="width: 35%; height: auto; object-fit: contain;" alt="Barre de progression">
-</div>
+<img src="./assets/progress.svg" width="720" alt="Parcours : BUT 1 et BUT 2 terminés, BUT 3 en cours, cycle ingénieur à venir">
 
 
-📍 Actuellement en fin de 2ème année – **50% du parcours accompli**
+📍 Actuellement en 3e année de BUT GEII
 
 ---
 
